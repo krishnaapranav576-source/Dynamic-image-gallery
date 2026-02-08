@@ -1,8 +1,13 @@
+body{
+ background: linear-gradient(135deg,#595CFF,#C6F8FF);
+ text-align: center;
+}
 .dynamic{
  display: flex;
  flex-wrap: wrap;
  justify-content: space-between;
  text-align: center;
+ 
  }
  .dynamic p{
   margin: 10px;
@@ -11,4 +16,10 @@
 .dynamic img{
   min-width: 50px;
   
+}
+.ig{
+  border: solid black 1px;
+  margin-bottom: 5px;
+  padding: 3px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
 }

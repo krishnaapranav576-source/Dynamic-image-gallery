@@ -5,4 +5,8 @@ import App from './App';
 
 var root = ReactDOM.createRoot(document.getElementById("root"))
 
-root.render(<App/>)
+root.render(
+<div>
+    <h1>Image-Gallery</h1>
+    <App/>
+</div>)

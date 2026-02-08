@@ -1,6 +1,6 @@
 function Imagegallery(props){
     return(
-        <div >
+        <div className="ig" >
             <img src={props.image} alt=""></img>
             <p>{props.title}</p>
             <p>{props.description}</p>
